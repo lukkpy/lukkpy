@@ -1,6 +1,6 @@
 ### Hola, soy Lucas 👋
 
-Estudiante de Ingeniería Civil Informática de la Universidad Técnica Federico Santa María,
+Estudiante de Ingeniería Civil Informática de la *Universidad Técnica Federico Santa María*,
 
 <h3>Tecnologías y herramientas</h3>
 
