@@ -2,9 +2,13 @@
 
 Estudiante de Ingeniería Civil Informática de la Universidad Técnica Federico Santa María,
 
-#### Tecnologías y herramientas
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<h3>Tecnologías y herramientas</h3>
+
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,py,vscode" />
+  </a>
+</p>
 
 #### Actividad en GitHub
 ![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=lukkpy&show_icons=true&theme=tokyonight)
